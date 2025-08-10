@@ -1,0 +1,2455 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" type="text/css" href="styles/style.css" />
+    <script defer src="script.js" type="text/javascript"></script>
+    <title>Examy</title>
+  </head>
+  <body>
+    <!-- HEADER - START -->
+
+    <div class="header">
+      <div class="header-content">
+        <div class="header-section">
+          <a href="/" class="logo-frame">
+            <img src="./assets/logo-07.svg" alt="logo" class="logo" />
+          </a>
+          <div class="search">
+            <input
+              type="text"
+              placeholder="ابحث عن أي شئ من هنا"
+              class="search-field"
+            />
+            <img
+              src="./assets/Vector5.svg"
+              alt="logo"
+              class="icon search-icon"
+            />
+          </div>
+        </div>
+        <div class="header-section">
+          <div class="header-section__row">
+            <img src="./assets/Vector3.svg" alt="settings-icon" class="icon" />
+            <p>الإعدادات</p>
+          </div>
+          <div class="header-section__row">
+            <img
+              src="./assets/Vector2.svg"
+              alt="notification-icon"
+              class="icon"
+            />
+            <p>الإشعارات</p>
+          </div>
+          <div class="user">
+            <div class="status">
+              <p class="initials">ع</p>
+              <span class="online">.</span>
+            </div>
+            <div>
+              <p class="username">أ. عبدالرحمن الملقي</p>
+              <p class="user-email">user@gmail.com</p>
+            </div>
+            <p class="arrow">&#x1F893;</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- HEADER - END -->
+
+    <!-- HERO - START -->
+
+    <div class="hero">
+      <!-- HERO HEAD -->
+
+      <div class="hero-head">
+        <div class="hero-comp hero-head-content">
+          <p class="hero-head__title">
+            اختبار نصفي أول متوسط . لغة عربية . الفصل الثاني
+          </p>
+          <div class="hero-head__actions">
+            <button class="btn header-section__row">
+              <img src="./assets/Vector4.svg" alt="share-icon" class="icon" />
+              <p>مشاركة</p>
+            </button>
+            <button
+              class="btn header-section__row download-btn"
+              draggable="true"
+            >
+              <img
+                src="./assets/Vector1.svg"
+                alt="download-icon"
+                class="icon"
+              />
+              <p>تحميل</p>
+            </button>
+            <button class="btn">نموذج الإجابة</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- HERO RESULT -->
+
+      <div>
+        <div class="hero-comp result-success">
+          <p class="success-message">تم إنشاء الإختبار بنجاح!</p>
+          <div class="points">
+            <div class="points-col">
+              <p>التكلفة</p>
+              <p>15 نقطة</p>
+            </div>
+            <div class="points-col">
+              <p>نقاطي</p>
+              <p>17</p>
+            </div>
+          </div>
+        </div>
+        <div class="hero-comp points-charge">
+          <p>سيتم خصم 5 نقاط عند حفظ التعديلات لتوليد النسخة الجديدة.</p>
+          <a href="/">شحن النقاط</a>
+        </div>
+      </div>
+
+      <!-- HERO - SIZES -->
+      <div class="hero-comp sizes">
+        <div class="sizes-section">
+          <p class="sizes-section__title">مقاسات ورقة الإختبار</p>
+          <p class="sizes-section__count">يعرض في (2) ورقة</p>
+        </div>
+        <div class="sizes-section">
+          <button class="btn btn-size large-font-btn">
+            <p class="large-check check-hidden">&#10004;</p>
+            <p>مقاس كبير</p>
+          </button>
+          <button class="btn btn-active btn-size small-font-btn">
+            <p class="small-check">&#10004;</p>
+            <p>مقاس صغير</p>
+          </button>
+        </div>
+      </div>
+
+      <!-- QUESTIONS - END -->
+
+      <!-- HERO - END -->
+    </div>
+
+    <!-- END -->
+    <ul class="sortable-list">
+      <li class="sortable-item" draggable="true">
+        <!-- HERO - QUESTIONS HEAD -->
+        <div class="hero-comp questions-head">
+          <p class="questions-title">السؤال الأول : اختر الإجابة الصحيحة</p>
+          <button class="btn btn-active btn-edit">تعديل</button>
+        </div>
+
+        <!-- QUESTIONS - START -->
+        <table class="questions">
+          <tbody>
+            <tr>
+              <td rowspan="2" class="index">1</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="question-text"
+                />
+              </td>
+            </tr>
+            <tr class="answers">
+              <td class="ans">
+                <input type="radio" id="firstAns" name="answer" />
+                <label for="firstAns">
+                  <input
+                    type="text"
+                    value="المجوسية"
+                    readonly
+                    class="answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="secondAns" name="answer" />
+                <label for="secondAns">
+                  <input
+                    type="text"
+                    value="النصرانية"
+                    readonly
+                    class="answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="thirdAns" name="answer" />
+                <label for="thirdAns">
+                  <input
+                    type="text"
+                    value="اليهودية"
+                    readonly
+                    class="answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="fourthAns" name="answer" />
+                <label for="fourthAns">
+                  <input
+                    type="text"
+                    value="الحنفية"
+                    readonly
+                    class="answer-text"
+                /></label>
+              </td>
+            </tr>
+            <tr>
+              <td rowspan="2" class="index">2</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="question-text"
+                />
+              </td>
+            </tr>
+            <tr class="answers">
+              <td class="ans">
+                <input type="radio" id="firstAns" name="secondAnswer" />
+                <label for="firstAns">
+                  <input
+                    type="text"
+                    value="المجوسية"
+                    readonly
+                    class="answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="secondAns" name="secondAnswer" />
+                <label for="secondAns">
+                  <input
+                    type="text"
+                    value="النصرانية"
+                    readonly
+                    class="answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="thirdAns" name="secondAnswer" />
+                <label for="thirdAns">
+                  <input
+                    type="text"
+                    value="اليهودية"
+                    readonly
+                    class="answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="fourthAns" name="secondAnswer" />
+                <label for="fourthAns">
+                  <input
+                    type="text"
+                    value="الحنفية"
+                    readonly
+                    class="answer-text"
+                /></label>
+              </td>
+            </tr>
+            <tr>
+              <td rowspan="2" class="index">3</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="question-text"
+                />
+              </td>
+            </tr>
+            <tr class="answers">
+              <td class="ans">
+                <input type="radio" id="firstAns" name="thirdAnswer" />
+                <label for="firstAns">
+                  <input
+                    type="text"
+                    value="المجوسية"
+                    readonly
+                    class="answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="secondAns" name="thirdAnswer" />
+                <label for="secondAns">
+                  <input
+                    type="text"
+                    value="النصرانية"
+                    readonly
+                    class="answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="thirdAns" name="thirdAnswer" />
+                <label for="thirdAns">
+                  <input
+                    type="text"
+                    value="اليهودية"
+                    readonly
+                    class="answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="fourthAns" name="thirdAnswer" />
+                <label for="fourthAns">
+                  <input
+                    type="text"
+                    value="الحنفية"
+                    readonly
+                    class="answer-text"
+                /></label>
+              </td>
+            </tr>
+            <tr>
+              <td rowspan="2" class="index">4</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="question-text"
+                />
+              </td>
+            </tr>
+            <tr class="answers">
+              <td class="ans">
+                <input type="radio" id="firstAns" name="fourthAnswer" />
+                <label for="firstAns">
+                  <input
+                    type="text"
+                    value="المجوسية"
+                    readonly
+                    class="answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="secondAns" name="fourthAnswer" />
+                <label for="secondAns">
+                  <input
+                    type="text"
+                    value="النصرانية"
+                    readonly
+                    class="answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="thirdAns" name="fourthAnswer" />
+                <label for="thirdAns">
+                  <input
+                    type="text"
+                    value="اليهودية"
+                    readonly
+                    class="answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="fourthAns" name="fourthAnswer" />
+                <label for="fourthAns">
+                  <input
+                    type="text"
+                    value="الحنفية"
+                    readonly
+                    class="answer-text"
+                /></label>
+              </td>
+            </tr>
+            <tr>
+              <td rowspan="2" class="index">5</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="question-text"
+                />
+              </td>
+            </tr>
+            <tr class="answers">
+              <td class="ans">
+                <input type="radio" id="firstAns" name="fifthAnswer" />
+                <label for="firstAns">
+                  <input
+                    type="text"
+                    value="المجوسية"
+                    readonly
+                    class="answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="secondAns" name="fifthAnswer" />
+                <label for="secondAns">
+                  <input
+                    type="text"
+                    value="النصرانية"
+                    readonly
+                    class="answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="thirdAns" name="fifthAnswer" />
+                <label for="thirdAns">
+                  <input
+                    type="text"
+                    value="اليهودية"
+                    readonly
+                    class="answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="fourthAns" name="fifthAnswer" />
+                <label for="fourthAns">
+                  <input
+                    type="text"
+                    value="الحنفية"
+                    readonly
+                    class="answer-text"
+                /></label>
+              </td>
+            </tr>
+            <tr>
+              <td rowspan="2" class="index">6</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="question-text"
+                />
+              </td>
+            </tr>
+            <tr class="answers">
+              <td class="ans">
+                <input type="radio" id="firstAns" name="sixthAnswer" />
+                <label for="firstAns">
+                  <input
+                    type="text"
+                    value="المجوسية"
+                    readonly
+                    class="answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="secondAns" name="sixthAnswer" />
+                <label for="secondAns">
+                  <input
+                    type="text"
+                    value="النصرانية"
+                    readonly
+                    class="answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="thirdAns" name="sixthAnswer" />
+                <label for="thirdAns">
+                  <input
+                    type="text"
+                    value="اليهودية"
+                    readonly
+                    class="answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="fourthAns" name="sixthAnswer" />
+                <label for="fourthAns">
+                  <input
+                    type="text"
+                    value="الحنفية"
+                    readonly
+                    class="answer-text"
+                /></label>
+              </td>
+            </tr>
+            <tr>
+              <td rowspan="2" class="index">7</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="question-text"
+                />
+              </td>
+            </tr>
+            <tr class="answers">
+              <td class="ans">
+                <input type="radio" id="firstAns" name="seventhAnswer" />
+                <label for="firstAns">
+                  <input
+                    type="text"
+                    value="المجوسية"
+                    readonly
+                    class="answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="secondAns" name="seventhAnswer" />
+                <label for="secondAns">
+                  <input
+                    type="text"
+                    value="النصرانية"
+                    readonly
+                    class="answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="thirdAns" name="seventhAnswer" />
+                <label for="thirdAns">
+                  <input
+                    type="text"
+                    value="اليهودية"
+                    readonly
+                    class="answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="fourthAns" name="seventhAnswer" />
+                <label for="fourthAns">
+                  <input
+                    type="text"
+                    value="الحنفية"
+                    readonly
+                    class="answer-text"
+                /></label>
+              </td>
+            </tr>
+            <tr>
+              <td rowspan="2" class="index">8</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="question-text"
+                />
+              </td>
+            </tr>
+            <tr class="answers">
+              <td class="ans">
+                <input type="radio" id="firstAns" name="eighthAnswer" />
+                <label for="firstAns">
+                  <input
+                    type="text"
+                    value="المجوسية"
+                    readonly
+                    class="answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="secondAns" name="eighthAnswer" />
+                <label for="secondAns">
+                  <input
+                    type="text"
+                    value="النصرانية"
+                    readonly
+                    class="answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="thirdAns" name="eighthAnswer" />
+                <label for="thirdAns">
+                  <input
+                    type="text"
+                    value="اليهودية"
+                    readonly
+                    class="answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="fourthAns" name="eighthAnswer" />
+                <label for="fourthAns">
+                  <input
+                    type="text"
+                    value="الحنفية"
+                    readonly
+                    class="answer-text"
+                /></label>
+              </td>
+            </tr>
+            <tr>
+              <td rowspan="2" class="index">9</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="question-text"
+                />
+              </td>
+            </tr>
+            <tr class="answers">
+              <td class="ans">
+                <input type="radio" id="firstAns" name="ninethAnswer" />
+                <label for="firstAns">
+                  <input
+                    type="text"
+                    value="المجوسية"
+                    readonly
+                    class="answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="secondAns" name="ninethAnswer" />
+                <label for="secondAns">
+                  <input
+                    type="text"
+                    value="النصرانية"
+                    readonly
+                    class="answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="thirdAns" name="ninethAnswer" />
+                <label for="thirdAns">
+                  <input
+                    type="text"
+                    value="اليهودية"
+                    readonly
+                    class="answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="fourthAns" name="ninethAnswer" />
+                <label for="fourthAns">
+                  <input
+                    type="text"
+                    value="الحنفية"
+                    readonly
+                    class="answer-text"
+                /></label>
+              </td>
+            </tr>
+          </tbody>
+          <tbody>
+            <tr>
+              <td rowspan="2" class="index">10</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="question-text"
+                />
+              </td>
+            </tr>
+            <tr class="answers">
+              <td class="ans">
+                <input type="radio" id="firstAns" name="tenthAnswer" />
+                <label for="firstAns">
+                  <input
+                    type="text"
+                    value="المجوسية"
+                    readonly
+                    class="answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="secondAns" name="tenthAnswer" />
+                <label for="secondAns">
+                  <input
+                    type="text"
+                    value="النصرانية"
+                    readonly
+                    class="answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="thirdAns" name="tenthAnswer" />
+                <label for="thirdAns">
+                  <input
+                    type="text"
+                    value="اليهودية"
+                    readonly
+                    class="answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="fourthAns" name="tenthAnswer" />
+                <label for="fourthAns">
+                  <input
+                    type="text"
+                    value="الحنفية"
+                    readonly
+                    class="answer-text"
+                /></label>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </li>
+      <li class="sortable-item" draggable="true">
+        <div class="hero-comp questions-head">
+          <p class="questions-title">السؤال الأول : اختر الإجابة الصحيحة</p>
+          <div>
+            <button class="btn restore-btn">استرجاع النموذج الأساسي</button>
+            <button class="btn btn-active second-edit-btn">تعديل</button>
+          </div>
+        </div>
+
+        <!-- QUESTIONS - V2 - START -->
+
+        <table class="questions">
+          <tbody>
+            <tr>
+              <td rowspan="2" class="index">1</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="second-question-text"
+                />
+              </td>
+            </tr>
+            <tr class="answers">
+              <td class="ans">
+                <input type="radio" id="firstAns" name="answer" />
+                <label for="firstAns">
+                  <input
+                    type="text"
+                    value="المجوسية"
+                    readonly
+                    class="second-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="secondAns" name="answer" />
+                <label for="secondAns">
+                  <input
+                    type="text"
+                    value="النصرانية"
+                    readonly
+                    class="second-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="thirdAns" name="answer" />
+                <label for="thirdAns">
+                  <input
+                    type="text"
+                    value="اليهودية"
+                    readonly
+                    class="second-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="fourthAns" name="answer" />
+                <label for="fourthAns">
+                  <input
+                    type="text"
+                    value="الحنفية"
+                    readonly
+                    class="second-answer-text"
+                /></label>
+              </td>
+            </tr>
+            <tr>
+              <td rowspan="2" class="index">2</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="second-question-text"
+                />
+              </td>
+            </tr>
+            <tr class="answers">
+              <td class="ans">
+                <input type="radio" id="firstAns" name="secondAnswer" />
+                <label for="firstAns">
+                  <input
+                    type="text"
+                    value="المجوسية"
+                    readonly
+                    class="second-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="secondAns" name="secondAnswer" />
+                <label for="secondAns">
+                  <input
+                    type="text"
+                    value="النصرانية"
+                    readonly
+                    class="second-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="thirdAns" name="secondAnswer" />
+                <label for="thirdAns">
+                  <input
+                    type="text"
+                    value="اليهودية"
+                    readonly
+                    class="second-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="fourthAns" name="secondAnswer" />
+                <label for="fourthAns">
+                  <input
+                    type="text"
+                    value="الحنفية"
+                    readonly
+                    class="second-answer-text"
+                /></label>
+              </td>
+            </tr>
+            <tr>
+              <td rowspan="2" class="index">3</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="second-question-text"
+                />
+              </td>
+            </tr>
+            <tr class="answers">
+              <td class="ans">
+                <input type="radio" id="firstAns" name="thirdAnswer" />
+                <label for="firstAns">
+                  <input
+                    type="text"
+                    value="المجوسية"
+                    readonly
+                    class="second-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="secondAns" name="thirdAnswer" />
+                <label for="secondAns">
+                  <input
+                    type="text"
+                    value="النصرانية"
+                    readonly
+                    class="second-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="thirdAns" name="thirdAnswer" />
+                <label for="thirdAns">
+                  <input
+                    type="text"
+                    value="اليهودية"
+                    readonly
+                    class="second-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="fourthAns" name="thirdAnswer" />
+                <label for="fourthAns">
+                  <input
+                    type="text"
+                    value="الحنفية"
+                    readonly
+                    class="second-answer-text"
+                /></label>
+              </td>
+            </tr>
+            <tr>
+              <td rowspan="2" class="index">4</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="second-question-text"
+                />
+              </td>
+            </tr>
+            <tr class="answers">
+              <td class="ans">
+                <input type="radio" id="firstAns" name="fourthAnswer" />
+                <label for="firstAns">
+                  <input
+                    type="text"
+                    value="المجوسية"
+                    readonly
+                    class="second-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="secondAns" name="fourthAnswer" />
+                <label for="secondAns">
+                  <input
+                    type="text"
+                    value="النصرانية"
+                    readonly
+                    class="second-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="thirdAns" name="fourthAnswer" />
+                <label for="thirdAns">
+                  <input
+                    type="text"
+                    value="اليهودية"
+                    readonly
+                    class="second-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="fourthAns" name="fourthAnswer" />
+                <label for="fourthAns">
+                  <input
+                    type="text"
+                    value="الحنفية"
+                    readonly
+                    class="second-answer-text"
+                /></label>
+              </td>
+            </tr>
+            <tr>
+              <td rowspan="2" class="index">5</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="second-question-text"
+                />
+              </td>
+            </tr>
+            <tr class="answers">
+              <td class="ans">
+                <input type="radio" id="firstAns" name="fifthAnswer" />
+                <label for="firstAns">
+                  <input
+                    type="text"
+                    value="المجوسية"
+                    readonly
+                    class="second-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="secondAns" name="fifthAnswer" />
+                <label for="secondAns">
+                  <input
+                    type="text"
+                    value="النصرانية"
+                    readonly
+                    class="second-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="thirdAns" name="fifthAnswer" />
+                <label for="thirdAns">
+                  <input
+                    type="text"
+                    value="اليهودية"
+                    readonly
+                    class="second-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="fourthAns" name="fifthAnswer" />
+                <label for="fourthAns">
+                  <input
+                    type="text"
+                    value="الحنفية"
+                    readonly
+                    class="second-answer-text"
+                /></label>
+              </td>
+            </tr>
+            <tr>
+              <td rowspan="2" class="index">6</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="second-question-text"
+                />
+              </td>
+            </tr>
+            <tr class="answers">
+              <td class="ans">
+                <input type="radio" id="firstAns" name="sixthAnswer" />
+                <label for="firstAns">
+                  <input
+                    type="text"
+                    value="المجوسية"
+                    readonly
+                    class="second-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="secondAns" name="sixthAnswer" />
+                <label for="secondAns">
+                  <input
+                    type="text"
+                    value="النصرانية"
+                    readonly
+                    class="second-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="thirdAns" name="sixthAnswer" />
+                <label for="thirdAns">
+                  <input
+                    type="text"
+                    value="اليهودية"
+                    readonly
+                    class="second-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="fourthAns" name="sixthAnswer" />
+                <label for="fourthAns">
+                  <input
+                    type="text"
+                    value="الحنفية"
+                    readonly
+                    class="second-answer-text"
+                /></label>
+              </td>
+            </tr>
+            <tr>
+              <td rowspan="2" class="index">7</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="second-question-text"
+                />
+              </td>
+            </tr>
+            <tr class="answers">
+              <td class="ans">
+                <input type="radio" id="firstAns" name="seventhAnswer" />
+                <label for="firstAns">
+                  <input
+                    type="text"
+                    value="المجوسية"
+                    readonly
+                    class="second-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="secondAns" name="seventhAnswer" />
+                <label for="secondAns">
+                  <input
+                    type="text"
+                    value="النصرانية"
+                    readonly
+                    class="second-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="thirdAns" name="seventhAnswer" />
+                <label for="thirdAns">
+                  <input
+                    type="text"
+                    value="اليهودية"
+                    readonly
+                    class="second-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="fourthAns" name="seventhAnswer" />
+                <label for="fourthAns">
+                  <input
+                    type="text"
+                    value="الحنفية"
+                    readonly
+                    class="second-answer-text"
+                /></label>
+              </td>
+            </tr>
+            <tr>
+              <td rowspan="2" class="index">8</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="second-question-text"
+                />
+              </td>
+            </tr>
+            <tr class="answers">
+              <td class="ans">
+                <input type="radio" id="firstAns" name="eighthAnswer" />
+                <label for="firstAns">
+                  <input
+                    type="text"
+                    value="المجوسية"
+                    readonly
+                    class="second-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="secondAns" name="eighthAnswer" />
+                <label for="secondAns">
+                  <input
+                    type="text"
+                    value="النصرانية"
+                    readonly
+                    class="second-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="thirdAns" name="eighthAnswer" />
+                <label for="thirdAns">
+                  <input
+                    type="text"
+                    value="اليهودية"
+                    readonly
+                    class="second-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="fourthAns" name="eighthAnswer" />
+                <label for="fourthAns">
+                  <input
+                    type="text"
+                    value="الحنفية"
+                    readonly
+                    class="second-answer-text"
+                /></label>
+              </td>
+            </tr>
+            <tr>
+              <td rowspan="2" class="index">9</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="second-question-text"
+                />
+              </td>
+            </tr>
+            <tr class="answers">
+              <td class="ans">
+                <input type="radio" id="firstAns" name="ninethAnswer" />
+                <label for="firstAns">
+                  <input
+                    type="text"
+                    value="المجوسية"
+                    readonly
+                    class="second-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="secondAns" name="ninethAnswer" />
+                <label for="secondAns">
+                  <input
+                    type="text"
+                    value="النصرانية"
+                    readonly
+                    class="second-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="thirdAns" name="ninethAnswer" />
+                <label for="thirdAns">
+                  <input
+                    type="text"
+                    value="اليهودية"
+                    readonly
+                    class="second-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="fourthAns" name="ninethAnswer" />
+                <label for="fourthAns">
+                  <input
+                    type="text"
+                    value="الحنفية"
+                    readonly
+                    class="second-answer-text"
+                /></label>
+              </td>
+            </tr>
+            <tr>
+              <td rowspan="2" class="index">10</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="second-question-text"
+                />
+              </td>
+            </tr>
+            <tr class="answers">
+              <td class="ans">
+                <input type="radio" id="firstAns" name="tenthAnswer" />
+                <label for="firstAns">
+                  <input
+                    type="text"
+                    value="المجوسية"
+                    readonly
+                    class="second-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="secondAns" name="tenthAnswer" />
+                <label for="secondAns">
+                  <input
+                    type="text"
+                    value="النصرانية"
+                    readonly
+                    class="second-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="thirdAns" name="tenthAnswer" />
+                <label for="thirdAns">
+                  <input
+                    type="text"
+                    value="اليهودية"
+                    readonly
+                    class="second-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="fourthAns" name="tenthAnswer" />
+                <label for="fourthAns">
+                  <input
+                    type="text"
+                    value="الحنفية"
+                    readonly
+                    class="second-answer-text"
+                /></label>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+
+        <!-- QUESTIONS - V2 - END -->
+      </li>
+      <li class="sortable-item" draggable="true">
+        <div class="hero-comp questions-head">
+          <p class="questions-title">السؤال السابع: القطعة</p>
+          <button class="btn btn-active compreh-edit-btn">تعديل</button>
+        </div>
+        <!-- COMPREHENSION - START -->
+        <table class="comprehension">
+          <tbody>
+            <tr>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="السؤال الأول: إقرأ القطعة وأجب عما يأتي:"
+                  readonly
+                  class="compreh-title"
+                />
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <textarea readonly class="compreh-text">
+يساعدك العسل على النوم لاحتوائه على الجلوكوز الذي يخفض مستويات الأوركسين، وهو ناقل عصبي يرفع مستوى اليقظة لديك. وثبت أيضًا أن ملعقة صغيرة واحدة من العسل قبل النوم تساعد في إعادة تعبئة الكبد بالجليكوجين أو الوقود الذي نحتاجه لجعله طوال الليل بدون طعام. إذا استطعت تناول العسل في ملعقة بدلاً من إضافته على الطعام، فهذه ميزة إضافية! يساعدك العسل على النوم لاحتوائه على الجلوكوز الذي يخفض مستويات الأوركسين، وهو ناقل عصبي يرفع مستوى اليقظة لديك. وثبت أيضًا أن ملعقة صغيرة واحدة من العسل قبل النوم تساعد في إعادة تعبئة الكبد بالجليكوجين أو الوقود الذي نحتاجه لجعله طوال الليل بدون طعام. إذا استطعت تناول العسل في ملعقة بدلاً من إضافته على الطعام، فهذه ميزة إضافية! يساعدك العسل على النوم لاحتوائه على الجلوكوز الذي يخفض مستويات الأوركسين، وهو ناقل عصبي يرفع مستوى اليقظة لديك. وثبت أيضًا أن ملعقة صغيرة واحدة من العسل قبل النوم تساعد في إعادة تعبئة الكبد بالجليكوجين أو الوقود الذي نحتاجه لجعله طوال الليل بدون طعام. إذا استطعت تناول العسل في ملعقة بدلاً من إضافته على الطعام، فهذه ميزة إضافية! </textarea
+                >
+              </td>
+            </tr>
+          </tbody>
+        </table>
+
+        <table class="questions">
+          <tbody>
+            <tr>
+              <td rowspan="2" class="index">1</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="compreh-question-text"
+                />
+              </td>
+            </tr>
+            <tr class="answers">
+              <td class="ans">
+                <input type="radio" id="firstAns" name="answer" />
+                <label for="firstAns">
+                  <input
+                    type="text"
+                    value="المجوسية"
+                    readonly
+                    class="compreh-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="secondAns" name="answer" />
+                <label for="secondAns">
+                  <input
+                    type="text"
+                    value="النصرانية"
+                    readonly
+                    class="compreh-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="thirdAns" name="answer" />
+                <label for="thirdAns">
+                  <input
+                    type="text"
+                    value="اليهودية"
+                    readonly
+                    class="compreh-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="fourthAns" name="answer" />
+                <label for="fourthAns">
+                  <input
+                    type="text"
+                    value="الحنفية"
+                    readonly
+                    class="compreh-answer-text"
+                /></label>
+              </td>
+            </tr>
+            <tr>
+              <td rowspan="2" class="index">2</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="compreh-question-text"
+                />
+              </td>
+            </tr>
+            <tr class="answers">
+              <td class="ans">
+                <input type="radio" id="firstAns" name="secondAnswer" />
+                <label for="firstAns">
+                  <input
+                    type="text"
+                    value="المجوسية"
+                    readonly
+                    class="compreh-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="secondAns" name="secondAnswer" />
+                <label for="secondAns">
+                  <input
+                    type="text"
+                    value="النصرانية"
+                    readonly
+                    class="compreh-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="thirdAns" name="secondAnswer" />
+                <label for="thirdAns">
+                  <input
+                    type="text"
+                    value="اليهودية"
+                    readonly
+                    class="compreh-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="fourthAns" name="secondAnswer" />
+                <label for="fourthAns">
+                  <input
+                    type="text"
+                    value="الحنفية"
+                    readonly
+                    class="compreh-answer-text"
+                /></label>
+              </td>
+            </tr>
+            <tr>
+              <td rowspan="2" class="index">3</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="compreh-question-text"
+                />
+              </td>
+            </tr>
+            <tr class="answers">
+              <td class="ans">
+                <input type="radio" id="firstAns" name="thirdAnswer" />
+                <label for="firstAns">
+                  <input
+                    type="text"
+                    value="المجوسية"
+                    readonly
+                    class="compreh-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="secondAns" name="thirdAnswer" />
+                <label for="secondAns">
+                  <input
+                    type="text"
+                    value="النصرانية"
+                    readonly
+                    class="compreh-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="thirdAns" name="thirdAnswer" />
+                <label for="thirdAns">
+                  <input
+                    type="text"
+                    value="اليهودية"
+                    readonly
+                    class="compreh-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="fourthAns" name="thirdAnswer" />
+                <label for="fourthAns">
+                  <input
+                    type="text"
+                    value="الحنفية"
+                    readonly
+                    class="compreh-answer-text"
+                /></label>
+              </td>
+            </tr>
+            <tr>
+              <td rowspan="2" class="index">4</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="compreh-question-text"
+                />
+              </td>
+            </tr>
+            <tr class="answers">
+              <td class="ans">
+                <input type="radio" id="firstAns" name="fourthAnswer" />
+                <label for="firstAns">
+                  <input
+                    type="text"
+                    value="المجوسية"
+                    readonly
+                    class="compreh-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="secondAns" name="fourthAnswer" />
+                <label for="secondAns">
+                  <input
+                    type="text"
+                    value="النصرانية"
+                    readonly
+                    class="compreh-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="thirdAns" name="fourthAnswer" />
+                <label for="thirdAns">
+                  <input
+                    type="text"
+                    value="اليهودية"
+                    readonly
+                    class="compreh-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="fourthAns" name="fourthAnswer" />
+                <label for="fourthAns">
+                  <input
+                    type="text"
+                    value="الحنفية"
+                    readonly
+                    class="compreh-answer-text"
+                /></label>
+              </td>
+            </tr>
+            <tr>
+              <td rowspan="2" class="index">5</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="compreh-question-text"
+                />
+              </td>
+            </tr>
+            <tr class="answers">
+              <td class="ans">
+                <input type="radio" id="firstAns" name="fifthAnswer" />
+                <label for="firstAns">
+                  <input
+                    type="text"
+                    value="المجوسية"
+                    readonly
+                    class="compreh-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="secondAns" name="fifthAnswer" />
+                <label for="secondAns">
+                  <input
+                    type="text"
+                    value="النصرانية"
+                    readonly
+                    class="compreh-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="thirdAns" name="fifthAnswer" />
+                <label for="thirdAns">
+                  <input
+                    type="text"
+                    value="اليهودية"
+                    readonly
+                    class="compreh-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="fourthAns" name="fifthAnswer" />
+                <label for="fourthAns">
+                  <input
+                    type="text"
+                    value="الحنفية"
+                    readonly
+                    class="compreh-answer-text"
+                /></label>
+              </td>
+            </tr>
+            <tr>
+              <td rowspan="2" class="index">6</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="compreh-question-text"
+                />
+              </td>
+            </tr>
+            <tr class="answers">
+              <td class="ans">
+                <input type="radio" id="firstAns" name="sixthAnswer" />
+                <label for="firstAns">
+                  <input
+                    type="text"
+                    value="المجوسية"
+                    readonly
+                    class="compreh-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="secondAns" name="sixthAnswer" />
+                <label for="secondAns">
+                  <input
+                    type="text"
+                    value="النصرانية"
+                    readonly
+                    class="compreh-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="thirdAns" name="sixthAnswer" />
+                <label for="thirdAns">
+                  <input
+                    type="text"
+                    value="اليهودية"
+                    readonly
+                    class="compreh-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="fourthAns" name="sixthAnswer" />
+                <label for="fourthAns">
+                  <input
+                    type="text"
+                    value="الحنفية"
+                    readonly
+                    class="compreh-answer-text"
+                /></label>
+              </td>
+            </tr>
+            <tr>
+              <td rowspan="2" class="index">7</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="compreh-question-text"
+                />
+              </td>
+            </tr>
+            <tr class="answers">
+              <td class="ans">
+                <input type="radio" id="firstAns" name="seventhAnswer" />
+                <label for="firstAns">
+                  <input
+                    type="text"
+                    value="المجوسية"
+                    readonly
+                    class="compreh-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="secondAns" name="seventhAnswer" />
+                <label for="secondAns">
+                  <input
+                    type="text"
+                    value="النصرانية"
+                    readonly
+                    class="compreh-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="thirdAns" name="seventhAnswer" />
+                <label for="thirdAns">
+                  <input
+                    type="text"
+                    value="اليهودية"
+                    readonly
+                    class="compreh-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="fourthAns" name="seventhAnswer" />
+                <label for="fourthAns">
+                  <input
+                    type="text"
+                    value="الحنفية"
+                    readonly
+                    class="compreh-answer-text"
+                /></label>
+              </td>
+            </tr>
+            <tr>
+              <td rowspan="2" class="index">8</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="compreh-question-text"
+                />
+              </td>
+            </tr>
+            <tr class="answers">
+              <td class="ans">
+                <input type="radio" id="firstAns" name="eighthAnswer" />
+                <label for="firstAns">
+                  <input
+                    type="text"
+                    value="المجوسية"
+                    readonly
+                    class="compreh-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="secondAns" name="eighthAnswer" />
+                <label for="secondAns">
+                  <input
+                    type="text"
+                    value="النصرانية"
+                    readonly
+                    class="compreh-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="thirdAns" name="eighthAnswer" />
+                <label for="thirdAns">
+                  <input
+                    type="text"
+                    value="اليهودية"
+                    readonly
+                    class="compreh-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="fourthAns" name="eighthAnswer" />
+                <label for="fourthAns">
+                  <input
+                    type="text"
+                    value="الحنفية"
+                    readonly
+                    class="compreh-answer-text"
+                /></label>
+              </td>
+            </tr>
+            <tr>
+              <td rowspan="2" class="index">9</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="compreh-question-text"
+                />
+              </td>
+            </tr>
+            <tr class="answers">
+              <td class="ans">
+                <input type="radio" id="firstAns" name="ninethAnswer" />
+                <label for="firstAns">
+                  <input
+                    type="text"
+                    value="المجوسية"
+                    readonly
+                    class="compreh-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="secondAns" name="ninethAnswer" />
+                <label for="secondAns">
+                  <input
+                    type="text"
+                    value="النصرانية"
+                    readonly
+                    class="compreh-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="thirdAns" name="ninethAnswer" />
+                <label for="thirdAns">
+                  <input
+                    type="text"
+                    value="اليهودية"
+                    readonly
+                    class="compreh-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="fourthAns" name="ninethAnswer" />
+                <label for="fourthAns">
+                  <input
+                    type="text"
+                    value="الحنفية"
+                    readonly
+                    class="compreh-answer-text"
+                /></label>
+              </td>
+            </tr>
+            <tr>
+              <td rowspan="2" class="index">10</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="compreh-question-text"
+                />
+              </td>
+            </tr>
+            <tr class="answers">
+              <td class="ans">
+                <input type="radio" id="firstAns" name="tenthAnswer" />
+                <label for="firstAns">
+                  <input
+                    type="text"
+                    value="المجوسية"
+                    readonly
+                    class="compreh-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="secondAns" name="tenthAnswer" />
+                <label for="secondAns">
+                  <input
+                    type="text"
+                    value="النصرانية"
+                    readonly
+                    class="compreh-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="thirdAns" name="tenthAnswer" />
+                <label for="thirdAns">
+                  <input
+                    type="text"
+                    value="اليهودية"
+                    readonly
+                    class="compreh-answer-text"
+                  />
+                </label>
+              </td>
+              <td class="ans">
+                <input type="radio" id="fourthAns" name="tenthAnswer" />
+                <label for="fourthAns">
+                  <input
+                    type="text"
+                    value="الحنفية"
+                    readonly
+                    class="compreh-answer-text"
+                /></label>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+
+        <table class="questions">
+          <tbody>
+            <tr>
+              <td rowspan="2" style="text-align: center">1</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="compreh-question-text"
+                />
+              </td>
+              <td style="width: 10%"></td>
+            </tr>
+            <tr class="answers"></tr>
+            <tr>
+              <td rowspan="2" style="text-align: center">2</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="compreh-question-text"
+                />
+              </td>
+              <td style="width: 10%"></td>
+            </tr>
+            <tr class="answers"></tr>
+            <tr>
+              <td rowspan="2" style="text-align: center">3</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="compreh-question-text"
+                />
+              </td>
+              <td style="width: 10%"></td>
+            </tr>
+            <tr class="answers"></tr>
+            <tr>
+              <td rowspan="2" style="text-align: center">4</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="compreh-question-text"
+                />
+              </td>
+              <td style="width: 10%"></td>
+            </tr>
+            <tr class="answers"></tr>
+            <tr>
+              <td rowspan="2" style="text-align: center">5</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="compreh-question-text"
+                />
+              </td>
+              <td style="width: 10%"></td>
+            </tr>
+            <tr class="answers"></tr>
+            <tr>
+              <td rowspan="2" style="text-align: center">6</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="compreh-question-text"
+                />
+              </td>
+              <td style="width: 10%"></td>
+            </tr>
+            <tr class="answers"></tr>
+            <tr>
+              <td rowspan="2" style="text-align: center">7</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="compreh-question-text"
+                />
+              </td>
+              <td style="width: 10%"></td>
+            </tr>
+            <tr class="answers"></tr>
+            <tr>
+              <td rowspan="2" style="text-align: center">8</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="compreh-question-text"
+                />
+              </td>
+              <td style="width: 10%"></td>
+            </tr>
+            <tr class="answers"></tr>
+            <tr>
+              <td rowspan="2" style="text-align: center">9</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="compreh-question-text"
+                />
+              </td>
+              <td style="width: 10%"></td>
+            </tr>
+            <tr class="answers"></tr>
+            <tr>
+              <td rowspan="2" style="text-align: center">10</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="compreh-question-text"
+                />
+              </td>
+              <td style="width: 10%"></td>
+            </tr>
+            <tr class="answers"></tr>
+          </tbody>
+        </table>
+
+        <!-- COMPREHENSION - END -->
+      </li>
+      <li class="sortable-item" draggable="true">
+        <!-- MATCHING - START -->
+        <div class="hero-comp questions-head">
+          <p class="questions-title">السؤال الثاني: سؤال مزاوجة</p>
+          <button class="btn btn-active matching-edit-btn">تعديل</button>
+        </div>
+
+        <table class="matching">
+          <tbody>
+            <tr>
+              <td colspan="6">
+                <input
+                  type="text"
+                  value="السؤال الثاني: صل بين العبارات في المجموعة (أ) بما يناسبها من المجموعة (ب):"
+                  readonly
+                  class="matching-text"
+                  style="text-align: right"
+                />
+              </td>
+            </tr>
+          </tbody>
+          <tbody>
+            <tr>
+              <td class="index">أ</td>
+              <td>
+                <input
+                  type="text"
+                  value="المجموعة (أ)"
+                  readonly
+                  class="matching-text matching-head"
+                />
+              </td>
+              <td style="width: 40%; border: none"></td>
+              <td class="index">ب</td>
+              <td>
+                <input
+                  type="text"
+                  value="المجموعة (ب)"
+                  readonly
+                  class="matching-text matching-head"
+                />
+              </td>
+            </tr>
+            <tr>
+              <td class="index">1</td>
+              <td>
+                <input
+                  type="text"
+                  value="الحنفية"
+                  readonly
+                  class="matching-text"
+                />
+              </td>
+              <td style="width: 40%; border: none"></td>
+              <td class="index"></td>
+              <td>
+                <input
+                  type="text"
+                  value="الحنفية"
+                  readonly
+                  class="matching-text"
+                />
+              </td>
+            </tr>
+            <tr>
+              <td class="index">2</td>
+              <td>
+                <input
+                  type="text"
+                  value="الحنفية"
+                  readonly
+                  class="matching-text"
+                />
+              </td>
+              <td style="width: 40%; border: none"></td>
+              <td class="index"></td>
+              <td>
+                <input
+                  type="text"
+                  value="الحنفية"
+                  readonly
+                  class="matching-text"
+                />
+              </td>
+            </tr>
+            <tr>
+              <td class="index">3</td>
+              <td>
+                <input
+                  type="text"
+                  value="الحنفية"
+                  readonly
+                  class="matching-text"
+                />
+              </td>
+              <td style="width: 40%; border: none"></td>
+              <td class="index"></td>
+              <td>
+                <input
+                  type="text"
+                  value="الحنفية"
+                  readonly
+                  class="matching-text"
+                />
+              </td>
+            </tr>
+            <tr>
+              <td class="index">4</td>
+              <td>
+                <input
+                  type="text"
+                  value="الحنفية"
+                  readonly
+                  class="matching-text"
+                />
+              </td>
+              <td style="width: 40%; border: none"></td>
+              <td class="index"></td>
+              <td>
+                <input
+                  type="text"
+                  value="الحنفية"
+                  readonly
+                  class="matching-text"
+                />
+              </td>
+            </tr>
+            <tr>
+              <td class="index">5</td>
+              <td>
+                <input
+                  type="text"
+                  value="الحنفية"
+                  readonly
+                  class="matching-text"
+                />
+              </td>
+              <td style="width: 40%; border: none"></td>
+              <td class="index"></td>
+              <td>
+                <input
+                  type="text"
+                  value="الحنفية"
+                  readonly
+                  class="matching-text"
+                />
+              </td>
+            </tr>
+            <tr>
+              <td class="index">6</td>
+              <td>
+                <input
+                  type="text"
+                  value="الحنفية"
+                  readonly
+                  class="matching-text"
+                />
+              </td>
+              <td style="width: 40%; border: none"></td>
+              <td class="index"></td>
+              <td>
+                <input
+                  type="text"
+                  value="الحنفية"
+                  readonly
+                  class="matching-text"
+                />
+              </td>
+            </tr>
+          </tbody>
+        </table>
+
+        <!-- MATCHING - END -->
+      </li>
+      <li class="sortable-item" draggable="true">
+        <!-- CALIGRAPHy - START -->
+        <div class="hero-comp questions-head">
+          <p class="questions-title">السؤال الثالث: أرسم بخط النسخ</p>
+          <button class="btn btn-active cali-edit-btn">تعديل</button>
+        </div>
+
+        <table class="comprehension">
+          <tbody>
+            <tr>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="السؤال الثالث: ارسمها بخط النسخ"
+                  readonly
+                  class="cali-title"
+                />
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <input
+                  type="text"
+                  value="يساعدك العسل على النوم لاحتوائه على الجلوكوز الذي يخفض مستويات الأوركسين، وهو ناقل عصبي"
+                  readonly
+                  class="cali-text-head"
+                />
+                <textarea readonly class="cali-text">
+..................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................</textarea
+                >
+              </td>
+            </tr>
+          </tbody>
+        </table>
+
+        <!-- CALIGRAPHy - END -->
+      </li>
+      <li class="sortable-item" draggable="true">
+        <!-- TREU OR FALSE - START -->
+
+        <div class="hero-comp questions-head">
+          <p class="questions-title">السؤال الرابع: صح أو خطأ</p>
+          <button class="btn btn-active true-false-btn">تعديل</button>
+        </div>
+
+        <table class="questions">
+          <tbody>
+            <tr>
+              <td rowspan="2" class="index">1</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="true-question-text"
+                />
+              </td>
+              <td style="width: 10%"></td>
+            </tr>
+            <tr class="answers"></tr>
+            <tr>
+              <td rowspan="2" class="index">2</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="true-question-text"
+                />
+              </td>
+              <td style="width: 10%"></td>
+            </tr>
+            <tr class="answers"></tr>
+            <tr>
+              <td rowspan="2" class="index">3</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="true-question-text"
+                />
+              </td>
+              <td style="width: 10%"></td>
+            </tr>
+            <tr class="answers"></tr>
+            <tr>
+              <td rowspan="2" class="index">4</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="true-question-text"
+                />
+              </td>
+              <td style="width: 10%"></td>
+            </tr>
+            <tr class="answers"></tr>
+            <tr>
+              <td rowspan="2" class="index">5</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="true-question-text"
+                />
+              </td>
+              <td style="width: 10%"></td>
+            </tr>
+            <tr class="answers"></tr>
+            <tr>
+              <td rowspan="2" class="index">6</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="true-question-text"
+                />
+              </td>
+              <td style="width: 10%"></td>
+            </tr>
+            <tr class="answers"></tr>
+            <tr>
+              <td rowspan="2" class="index">7</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="true-question-text"
+                />
+              </td>
+              <td style="width: 10%"></td>
+            </tr>
+            <tr class="answers"></tr>
+            <tr>
+              <td rowspan="2" class="index">8</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="true-question-text"
+                />
+              </td>
+              <td style="width: 10%"></td>
+            </tr>
+            <tr class="answers"></tr>
+            <tr>
+              <td rowspan="2" class="index">9</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="true-question-text"
+                />
+              </td>
+              <td style="width: 10%"></td>
+            </tr>
+            <tr class="answers"></tr>
+            <tr>
+              <td rowspan="2" class="index">10</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="هي دين إبراهيم عليه السلام وكان عليها النبي صلى الله عليه وسلم قبل البعثة:"
+                  readonly
+                  class="true-question-text"
+                />
+              </td>
+              <td style="width: 10%"></td>
+            </tr>
+            <tr class="answers"></tr>
+          </tbody>
+        </table>
+
+        <!-- TREU OR FALSE - END -->
+      </li>
+      <li class="sortable-item" draggable="true">
+        <!-- MEMORIZATION - START -->
+
+        <div class="hero-comp questions-head">
+          <p class="questions-title">السؤال السادس: إملاء</p>
+          <button class="btn btn-active memory-btn">تعديل</button>
+        </div>
+
+        <table class="comprehension">
+          <tbody>
+            <tr>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="السؤال السادس: اكتب ما يملي عليك"
+                  readonly
+                  class="memory-title"
+                />
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <textarea readonly class="memory-text">
+..................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................</textarea
+                >
+              </td>
+            </tr>
+          </tbody>
+        </table>
+
+        <!-- MEMORIZATION - END -->
+      </li>
+      <li class="sortable-item" draggable="true">
+        <!-- MAP - START -->
+        <div class="hero-comp questions-head">
+          <p class="questions-title">السؤال السادس: اختر الإجابة الصحيحة</p>
+          <button class="btn btn-active">تعديل</button>
+        </div>
+
+        <table class="questions maps">
+          <tbody>
+            <tr>
+              <td rowspan="2" style="text-align: center">14</td>
+              <td colspan="4">
+                <input
+                  type="text"
+                  value="اختر خريطة سوريا الصحيحة:"
+                  readonly
+                  class="map-text"
+                />
+              </td>
+            </tr>
+            <tr class="answers">
+              <td style="padding: 1rem">
+                <p>أ</p>
+                <img src="/assets/map.png" alt="map" class="map" />
+              </td>
+              <td style="padding: 1rem">
+                <p>ب</p>
+                <img src="/assets/map.png" alt="map" class="map" />
+              </td>
+              <td style="padding: 1rem">
+                <p>ج</p>
+                <img src="/assets/map.png" alt="map" class="map" />
+              </td>
+              <td style="padding: 1rem">
+                <p>د</p>
+                <img src="/assets/map.png" alt="map" class="map" />
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <!-- MAP - END -->
+      </li>
+    </ul>
+  </body>
+</html>
